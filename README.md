@@ -1,24 +1,33 @@
 # wazo-react-native-demo
+
+> [!NOTE]
+> This repository is community-maintained.
+> Have questions or need help? Join us on [Mattermost](https://mm.wazo.community/wazo-platform/)
+
 A simple demonstration of Wazo's SDK with React Native
 
+## Running
 
-## Development
+```sh
+yarn install
+yarn start
+```
 
-### Issues
-To fix react build.
+In another terminal:
 
-- Go to xcode, add scheme React. Product, schemes, manage schemes and add React.
+```sh
+yarn android
+# or
+yarn ios
+```
 
-To fix glog build.
+## iOS build issues
+
+To fix the React build, add the React scheme in Xcode: Product > Scheme > Manage Schemes.
+
+To fix the glog build:
 
 ```sh
 cd node_modules/react-native/third-party/glog-0.3.4
 sh ../../scripts/ios-configure-glog.sh
-```
-
-#### WebRTC.framework/WebRTC' does not contain bitcode.
-
-Run :
-```sh
-yarn download-webrtc-bitecode
 ```
